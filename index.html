@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyển đổi Bố cục Thời trang Responsive</title>
+
+    <link href="public/css/bootstrap.min.css" rel="stylesheet">
+    <script src="public/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+
+<body>
+
+    <div class="top-bar text-center py-2 position-relative">
+        <span class="small-text">Free shipping for order above $200. Shop now!</span>
+        <button type="button" class="btn-close btn-close-sm position-absolute end-0 top-50 translate-middle-y me-3"
+            aria-label="Close"></button>
+    </div>
+
+    <header class="main-header py-3 py-md-4 border-bottom">
+        <div class="container-fluid px-3 px-md-5">
+            <div class="header-flex-wrapper d-flex align-items-center justify-content-between">
+
+                <div class="header-left-block flex-shrink-0">
+                    <div class="desktop-socials d-none d-md-flex align-items-center gap-3">
+                        <a href="#" class="social-link text-dark"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link text-dark"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-link text-dark"><i class="bi bi-pinterest"></i></a>
+                        <a href="#" class="social-link text-dark"><i class="bi bi-vimeo"></i></a>
+                        <a href="#" class="social-link text-dark"><i class="bi bi-instagram"></i></a>
+                    </div>
+                    <div class="mobile-logo d-md-none">
+                        <a href="#" class="logo-text">Salehub</a>
+                    </div>
+                </div>
+
+                <div class="header-center-block flex-grow-1 text-center">
+                    <div class="desktop-logo d-none d-md-block">
+                        <a href="#" class="logo-text">Salehub</a>
+                    </div>
+
+                    <div class="mobile-search-box d-md-none mx-2 mx-sm-3">
+                        <form action="#" class="position-relative search-round-form">
+                            <input type="text" class="form-control search-input-field"
+                                placeholder="What are you looking for ?">
+                            <button type="submit"
+                                class="btn search-action-btn position-absolute top-50 translate-middle-y end-0 me-2 shadow-none">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="header-right-block flex-shrink-0 d-flex justify-content-end align-items-center">
+                    <div class="desktop-utilities d-none d-md-flex align-items-center gap-4">
+                        <a href="#" class="text-dark"><i class="bi bi-search"></i></a>
+                        <span class="divider-line"></span>
+                        <a href="#" class="text-dark"><i class="bi bi-person-lines-fill unique-user-icon"></i></a>
+                        <span class="divider-line"></span>
+                        <a href="#" class="cart-icon text-dark text-decoration-none">
+                            <i class="bi bi-bag"></i>
+                            <span class="style-badge">0</span>
+                        </a>
+                    </div>
+
+                    <button class="navbar-toggler mobile-burger-btn p-0 border-0 d-md-none" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#menuSalehub">
+                        <div class="burger-lines-4">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-md navbar-light p-0 header-nav">
+        <div class="container-fluid p-0">
+            <div class="collapse navbar-collapse justify-content-center" id="menuSalehub">
+                <ul
+                    class="navbar-nav text-uppercase text-center w-100 justify-content-center py-2 py-md-0 border-bottom-md">
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Pages</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Women</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Men</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section position-relative">
+        <img src="public/images/s-4-1_b1f1486f-a205-466e-868c-43c691e3c3d6_2048x.jpg" alt="Summer Dresses New Arrival"
+            class="hero-bg-img">
+
+        <div class="hero-content-overlay d-flex align-items-center">
+            <div class="container-fluid px-4 px-md-5 w-100">
+                <div class="row">
+                    <div class="col-xl-5 col-lg-6 col-md-8 col-sm-10 text-start ps-md-5">
+                        <p class="hero-sub-title">New Arrival</p>
+                        <h1 class="hero-title">
+                            <span class="title-top">SUMMER</span>
+                            <span class="title-bottom">DRESSES</span>
+                        </h1>
+                        <p class="hero-desc">Uncompromising in style, quality and performance.</p>
+                        <a href="#" class="btn btn-dark btn-shop-collection">Shop the collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="intro-text text-center py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-9 col-lg-8">
+                    <p class="quote-content">
+                        “There are no ugly women, there are just the ones who don't know how to make them look good.”
+                    </p>
+
+                    <div class="quote-author d-flex align-items-center justify-content-center">
+                        <span class="author-line"></span>
+                        <span class="author-name">SaleHub Fashion</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-section py-5">
+        <div class="container-fluid px-md-5">
+            <div class="row row-cols-1 row-cols-md-3 g-4 product-grid">
+
+                <div class="col product-card text-center">
+                    <div class="product-img-box">
+                        <img src="public/images/img-1_900x.jpg" alt="Solid Crop Slim Cami Top" class="img-fluid">
+                    </div>
+                    <div class="product-info-box mt-3">
+                        <h5 class="product-title">Solid Crop Slim Cami Top</h5>
+                        <p class="product-desc">Explore the impeccably crafted styles defined by a modern Americana
+                            aesthetic.</p>
+                    </div>
+                </div>
+
+                <div class="col product-card text-center d-flex flex-column">
+                    <div class="product-info-box mb-3 order-1">
+                        <h5 class="product-title">Denim Jacket Outfits</h5>
+                        <p class="product-desc">See our top-picks for jean jackets that are oversized, distressed, and
+                            downright cool.</p>
+                    </div>
+                    <div class="product-img-box order-2">
+                        <img src="public/images/img-2_900x.jpg" alt="Denim Jacket Outfits" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col product-card text-center">
+                    <div class="product-img-box">
+                        <img src="public/images/1_4b6df0cc-511d-4f31-8475-08b1346b1921_540x.jpg"
+                            alt="High Turtleneck Jumper" class="img-fluid">
+                    </div>
+                    <div class="product-info-box mt-3">
+                        <h5 class="product-title">High Turtleneck Jumper</h5>
+                        <p class="product-desc">Explore the impeccably crafted styles defined by a modern Americana
+                            aesthetic.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="recommended-section pt-5 mb-5">
+        <div class="container-fluid px-md-5">
+
+            <h2 class="section-main-title text-center mb-5">RECOMMENDED FOR YOU</h2>
+
+            <div class="row row-cols-2 row-cols-md-4 g-4 product-recommend-grid">
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_bc70b428-ba01-434a-87f7-7fc276929722_540x.jpg" alt="Product 1"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">Eco aware long sleeve blouse</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-half"></i></div>
+                        <p class="rc-price mb-2">$47.00</p>
+                        <div class="rc-colors d-flex gap-1 align-items-center">
+                            <a href="#" class="color-circle active"
+                                style="background-image: url('public/images/1_bc70b428-ba01-434a-87f7-7fc276929722_540x.jpg');"
+                                data-target-src="public/images/1_bc70b428-ba01-434a-87f7-7fc276929722_540x.jpg"></a>
+                            <a href="#" class="color-circle"
+                                style="background-image: url('public/images/5_f262bbb4-ddec-4217-8446-2ac307e0ad96_50x50.jpg');"
+                                data-target-src="public/images/5_f262bbb4-ddec-4217-8446-2ac307e0ad96_50x50.jpg"></a>
+                            <a href="#" class="color-circle" style="background-image: url('public/images/9_50x50.jpg');"
+                                data-target-src="public/images/9_50x50.jpg"></a>
+                            <span class="color-more">+ 2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg" alt="Product 2"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">Eco Aware organic cotton top</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-half"></i></div>
+                        <p class="rc-price mb-2">$39.00</p>
+                        <div class="rc-colors d-flex gap-1 align-items-center">
+                            <a href="#" class="color-circle active"
+                                style="background-image: url('public/images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg');"
+                                data-target-src="public/images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg"></a>
+                            <a href="#" class="color-circle"
+                                style="background-image: url('public/images/5_bcff670c-87f8-47c7-a8f5-7aa2b3e8b472_50x50.jpg'); border: 1px solid #ddd;"
+                                data-target-src="public/images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg"></a>
+                            <a href="#" class="color-circle"
+                                style="background-image: url('public/images/1_5cb5d1e1-2c31-499b-9010-ccac2fecf49e_50x50.jpg');"
+                                data-target-src="public/images/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg"></a>
+                            <span class="color-more">+ 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_4b80156e-4a28-40af-a292-dc465bf35b1a_720x.jpg" alt="Product 3"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">Blended wool coat</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star"></i><i class="bi bi-star"></i><i
+                                class="bi bi-star"></i><i class="bi bi-star"></i><i class="bi bi-star"></i></div>
+
+                        <p class="rc-price mb-2">$156.00 <span class="badge text-bg-light fw-normal text-muted"
+                                style="font-size:0.65rem;"><i class="bi bi-emoji-frown me-1"></i>Sold out</span></p>
+                    </div>
+                </div>
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_c02958e8-91cd-4497-83ce-e5509baad4b4_720x.jpg" alt="Product 4"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">High waist cargo joggers</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i></div>
+                        <p class="rc-price mb-2">$72.00</p>
+                    </div>
+                </div>
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg" alt="Product 5"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">Oversized jacket with denim panels</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i></div>
+                        <p class="rc-price mb-2">$33.00</p>
+                        <div class="rc-colors d-flex gap-1 align-items-center">
+                            <a href="#" class="color-circle active"
+                                style="background-image: url('public/images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg');"
+                                data-target-src="public/images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg"></a>
+                            <a href="#" class="color-circle"
+                                style="background-image: url('public/images/1_e35958cd-3f41-4262-85ab-017f8a776679_50x50.jpg');"
+                                data-target-src="public/images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg"></a>
+                            <a href="#" class="color-circle"
+                                style="background-image: url('public/images/1_d698b06f-6999-4580-ac7e-b27317b686f4_50x50.jpg'); border:1px solid #ddd;"
+                                data-target-src="public/images/5_225b97d3-5005-45cf-b46e-3d7d6ea50d47_720x.jpg"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_b5ddc236-576a-4f61-9439-8ccc8f44d2c4_720x.jpg" alt="Product 6"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">High collar quilted jacket</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i></div>
+                        <p class="rc-price mb-2">$132.00</p>
+                    </div>
+                </div>
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_d8a840f3-d40e-4d28-8191-715f1a7874e4_720x.jpg" alt="Product 7"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">Basic sweat joggers</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i></div>
+                        <p class="rc-price mb-2">$11.00 <del class="text-muted fw-normal"
+                                style="font-size:0.75rem;">$13.00</del></p>
+                    </div>
+                </div>
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_a623080a-877d-4b4b-b4be-2521798cef99_720x.jpg" alt="Product 8"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">Loose fit trousers with belt</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star"></i><i class="bi bi-star"></i><i
+                                class="bi bi-star"></i><i class="bi bi-star"></i><i class="bi bi-star"></i></div>
+                        <p class="rc-price mb-2">$84.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trending-lookbook-section my-5">
+        <div class="container-fluid p-0">
+            <div class="row g-0 align-items-center">
+
+                <div class="col-12 col-md-6 position-relative lookbook-banner">
+                    <img src="public/images/bn-is_1_230x316_crop_center.png" alt="Lookbook Trend"
+                        class="img-fluid w-100 h-100 object-fit-cover">
+
+                    <a href="#" class="hotspot-pin pin-top" style="top: 50%; left: 63%;">
+                        <span class="pin-pulse"></span>
+                        <i class="bi bi-plus"></i>
+                    </a>
+
+                    <a href="#" class="hotspot-pin pin-bottom" style="top: 80%; left: 40%;">
+                        <span class="pin-pulse"></span>
+                        <i class="bi bi-plus"></i>
+                    </a>
+                </div>
+
+                <div
+                    class="col-12 col-md-6 trending-slider-box d-flex flex-column align-items-center justify-content-center py-5 position-relative">
+                    <h4 class="trending-title fw-bold text-uppercase mb-4 tracking-wider">Top Trending</h4>
+
+                    <button class="slide-nav-btn btn-prev position-absolute start-0 ms-4">
+                        <i class="bi bi-chevron-left"></i>
+                    </button>
+
+                    <div class="trending-product-card text-center" style="max-width: 320px;">
+                        <div class="tp-img-box mb-3">
+                            <img src="public/images/1_8624266d-ffc8-44db-b030-5f62c62138d5_540x.jpg"
+                                alt="Faux suede biker jacket" class="img-fluid">
+                        </div>
+                        <div class="tp-info-box">
+                            <h6 class="rc-title mb-1">Faux suede biker jacket</h6>
+                            <div class="rc-stars mb-2">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star"></i>
+                            </div>
+                            <p class="rc-price mb-3 fw-semibold">$60.00</p>
+
+                            <div class="rc-colors d-flex gap-2 justify-content-center align-items-center">
+                                <a href="#" class="color-circle active"
+                                    style="background-image: url('public/images/1_8624266d-ffc8-44db-b030-5f62c62138d5_540x.jpg');"
+                                    data-target-src="public/images/1_8624266d-ffc8-44db-b030-5f62c62138d5_540x.jpg"></a>
+                                <a href="#" class="color-circle"
+                                    style="background-image: url('public/images/4_134c3653-e3f1-4c43-8367-086c066c1762_50x50.jpg');"
+                                    data-target-src="public/images/4_134c3653-e3f1-4c43-8367-086c066c1762_50x50.jpg"></a>
+                                <a href="#" class="color-circle"
+                                    style="background-image: url('public/images/6_357432d4-bdfd-446f-aaff-fd28dbba3109_50x50.jpg');"
+                                    data-target-src="public/images/6_357432d4-bdfd-446f-aaff-fd28dbba3109_50x50.jpg"></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="slide-nav-btn btn-next position-absolute end-0 me-4">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="bestsellers-section py-5 mb-5">
+        <div class="container-fluid px-md-5">
+
+            <h2 class="section-main-title text-center mb-5 fw-bold text-uppercase" style="letter-spacing: 1px;">Best
+                Sellers</h2>
+
+            <div class="row row-cols-2 row-cols-md-4 g-4 product-bestsellers-grid">
+
+                <div class="col recommended-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_fb07f6fc-f4bb-46a9-966d-1a0b66e6960a_540x.jpg" alt="Product 1"
+                            class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title">Eco aware long sleeve blouse</h6>
+                        <div class="rc-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-half"></i></div>
+                        <p class="rc-price mb-2">$47.00</p>
+                        <div class="rc-colors d-flex gap-1 align-items-center">
+                            <a href="#" class="color-circle active"
+                                style="background-image: url('public/images/1_fb07f6fc-f4bb-46a9-966d-1a0b66e6960a_540x.jpg');"
+                                data-target-src="public/images/1_fb07f6fc-f4bb-46a9-966d-1a0b66e6960a_540x.jpg"></a>
+                            <a href="#" class="color-circle"
+                                style="background-image: url('public/images/3_8577e617-d687-43a4-bd96-d1950e73ecaf_50x50.jpg');"
+                                data-target-src="public/images/3_8577e617-d687-43a4-bd96-d1950e73ecaf_50x50.jpg"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col bestseller-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_423afc51-89a7-412d-b94e-1905f35af736_540x.jpg"
+                            alt="Black Bomber Jacket" class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title mb-1">Black Bomber Jacket</h6>
+                        <div class="rc-stars mb-1">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i>
+                        </div>
+                        <p class="rc-price mb-2 fw-semibold">$16.00</p>
+                    </div>
+                </div>
+
+                <div class="col bestseller-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_afb70b63-ea30-4380-b7d3-8e5e765569aa_540x.jpg"
+                            alt="Black Denim Jacket" class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title mb-1">Black Denim Jacket</h6>
+                        <div class="rc-stars mb-1">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                        </div>
+                        <p class="rc-price mb-2 fw-semibold">$85.00</p>
+                    </div>
+                </div>
+
+                <div class="col bestseller-card">
+                    <div class="rc-img-box mb-3">
+                        <img src="public/images/1_225b9840-5824-4a66-801e-fa5640519db5_540x.jpg"
+                            alt="Lightweight bomber jacket" class="img-fluid main-rc-img">
+                    </div>
+                    <div class="rc-info-box">
+                        <h6 class="rc-title mb-1">Lightweight bomber jacket</h6>
+                        <div class="rc-stars mb-1">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="rc-price mb-2 fw-semibold">$74.00</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-products-section my-5">
+        <div class="container-fluid p-0">
+            <div class="row g-0 position-relative-center-box">
+
+                <div class="col-12 col-md-6 featured-banner">
+                    <img src="public/images/img-5_1512x.jpg" alt="Featured Product Front"
+                        class="img-fluid w-100 object-fit-cover">
+                </div>
+
+                <div class="col-12 col-md-6 featured-banner">
+                    <img src="public/images/img-8_1512x.jpg" alt="Featured Product Back"
+                        class="img-fluid w-100 object-fit-cover">
+                </div>
+
+                <div
+                    class="featured-content-overlay text-center d-flex flex-column align-items-center justify-content-center">
+                    <span class="text-uppercase small-featured-title text-muted fw-bold mb-2">Featured Products</span>
+                    <h3 class="featured-main-title fw-bold text-uppercase mb-3">Scallop Trim Solid Tee</h3>
+                    <p class="featured-desc text-muted mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+                        Vivamus egestas accumsan velit et malesuada ante tempus non viverra.
+                    </p>
+                    <a href="#" class="btn btn-featured-shop text-uppercase fw-bold">Shop Now</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="testimonials-section py-5 mb-5">
+        <div class="container">
+
+            <h2 class="section-main-title text-center mb-5 fw-bold text-uppercase" style="letter-spacing: 1px;">From Our
+                Customers</h2>
+
+            <div class="row align-items-stretch position-relative testimonials-grid">
+
+                <div class="col-12 col-md-6 testimonial-item pe-md-5 mb-4 mb-md-0">
+                    <div class="d-flex flex-column h-100 justify-content-between">
+                        <div>
+                            <div class="quote-icon mb-3">
+                                <i class="bi bi-quote"></i>
+                            </div>
+                            <div class="rc-stars mb-3">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="testimonial-text text-muted mb-4">
+                                Best purchase I've made this winter! The color and knitting are exquisite and it's so
+                                comfy! Went from NYC to Miami without ever taking it off. Super cute!!
+                            </p>
+                        </div>
+
+                        <div class="customer-info-box d-flex align-items-center gap-3">
+                            <img src="public/images/av-1_80x.png" alt="Christina M." class="rounded-circle avatar-img">
+                            <span class="customer-name-address text-muted">
+                                <span class="author-line me-2"></span>Christina M. / From Canada
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-divider d-none d-md-block"></div>
+
+                <div class="col-12 col-md-6 testimonial-item ps-md-5">
+                    <div class="d-flex flex-column h-100 justify-content-between">
+                        <div>
+                            <div class="quote-icon mb-3">
+                                <i class="bi bi-quote"></i>
+                            </div>
+                            <div class="rc-stars mb-3">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star"></i>
+                            </div>
+                            <p class="testimonial-text text-muted mb-4">
+                                Clothers are addicting! Love this brand and shoe. The arch support is wonderful and
+                                helps for long hours on your body. The narrow heel is wonderfully !
+                            </p>
+                        </div>
+
+                        <div class="customer-info-box d-flex align-items-center gap-3">
+                            <img src="public/images/av-2_80x.png" alt="Dean D." class="rounded-circle avatar-img">
+                            <span class="customer-name-address text-muted">
+                                <span class="author-line me-2"></span>Dean D. / Australia
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-dots-box d-flex justify-content-center gap-2 mt-5">
+                <span class="dot-item active"></span>
+                <span class="dot-item"></span>
+                <span class="dot-item"></span>
+            </div>
+
+        </div>
+    </section>
+    <section class="blog-section py-5 mb-5">
+        <div class="container">
+
+            <h2 class="section-main-title text-center mb-5 fw-bold text-uppercase" style="letter-spacing: 1px;">From Our
+                Blog</h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-4 blog-item-card">
+                    <a href="#" class="text-decoration-none">
+                        <div class="blog-img-box mb-3">
+                            <img src="public/images/blog-1_900x.png" alt="Blog Post 1" class="img-fluid w-100">
+                        </div>
+                        <div class="blog-info-box">
+                            <div class="blog-date text-uppercase text-muted mb-2 d-flex align-items-center gap-1">
+                                <i class="bi bi-calendar3"></i> 03 March 2021
+                            </div>
+                            <h4 class="blog-title">5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's Day</h4>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-12 col-md-4 blog-item-card">
+                    <a href="#" class="text-decoration-none">
+                        <div class="blog-img-box mb-3">
+                            <img src="public/images/blog-2_900x.png" alt="Blog Post 2" class="img-fluid w-100">
+                        </div>
+                        <div class="blog-info-box">
+                            <div class="blog-date text-uppercase text-muted mb-2 d-flex align-items-center gap-1">
+                                <i class="bi bi-calendar3"></i> 03 March 2021
+                            </div>
+                            <h4 class="blog-title">How To Be "Good With Money" According To 4 Female Financial Experts
+                            </h4>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-12 col-md-4 blog-item-card">
+                    <a href="#" class="text-decoration-none">
+                        <div class="blog-img-box mb-3">
+                            <img src="public/images/blog-3_900x.png" alt="Blog Post 3" class="img-fluid w-100">
+                        </div>
+                        <div class="blog-info-box">
+                            <div class="blog-date text-uppercase text-muted mb-2 d-flex align-items-center gap-1">
+                                <i class="bi bi-calendar3"></i> 03 March 2021
+                            </div>
+                            <h4 class="blog-title">This Scandi Influencer's Shoe Collaboration Is The Gift That Keeps On
+                                Giving</h4>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="instagram-section py-5">
+        <div class="container">
+            <div class="row align-items-center pe-0">
+
+                <div class="col-12 col-lg-5 mb-5 mb-lg-0 pe-lg-5">
+                    <div class="insta-text-box">
+                        <div class="insta-icon mb-4">
+                            <span class="insta-heart-bubble">
+                                <i class="bi bi-heart"></i>
+                            </span>
+                        </div>
+                        <h2 class="insta-heading fw-bold mb-2">Follow us on Instagram</h2>
+                        <p class="insta-username mb-4">
+                            <a href="#" class="text-decoration-none text-dark">@vinovatheme</a>
+                        </p>
+
+                        <p class="insta-desc text-muted mb-4">
+                            Contemporary wardrobe staples and authentic style for the modern man and women.
+                            Follow us for the latest trends. <br> Tag us and get featured
+                            <a href="#" class="text-dark text-decoration-none">@vinovatheme</a>
+                        </p>
+
+                        <a href="#" class="insta-link-url text-muted text-decoration-none">instagram.com/vinovatheme</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-7 d-flex justify-content-end pe-0Ps">
+                    <div class="instagram-grid">
+                        <div class="insta-grid-item item-1">
+                            <img src="public/images/bn-is_6_161x246_crop_center.png" alt="Instagram 1"
+                                class="img-fluid w-100 h-100">
+                        </div>
+                        <div class="insta-grid-item item-2">
+                            <img src="public/images/bn-is_1_230x316_crop_center.png" alt="Instagram 2"
+                                class="img-fluid w-100 h-100">
+                        </div>
+                        <div class="insta-grid-item item-3">
+                            <img src="public/images/bn-is_5_190x153_crop_center.png" alt="Instagram 3"
+                                class="img-fluid w-100 h-100">
+                        </div>
+                        <div class="insta-grid-item item-4">
+                            <img src="public/images/bn-is_4_193x142_crop_center.png" alt="Instagram 4"
+                                class="img-fluid w-100 h-100">
+                        </div>
+                        <div class="insta-grid-item item-5">
+                            <img src="public/images/bn-is_2_197x230_crop_center.png" alt="Instagram 5"
+                                class="img-fluid w-100 h-100">
+                        </div>
+                        <div class="insta-grid-item item-6">
+                            <img src="public/images/bn-is_3_190x239_crop_center.png" alt="Instagram 6"
+                                class="img-fluid w-100 h-100">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="services-footer-row row g-4 mt-5 pt-5">
+                <div
+                    class="col-12 col-md-4 d-flex align-items-center gap-3 justify-content-md-start justify-content-center">
+                    <div class="service-icon-box">
+                        <i class="bi bi-truck text-dark fs-3"></i>
+                    </div>
+                    <div class="service-info">
+                        <h6 class="mb-1 fw-bold text-uppercase" style="font-size: 0.78rem; letter-spacing: 0.5px;">Free
+                            Shipping</h6>
+                        <p class="mb-0 text-muted" style="font-size: 0.75rem;">On all US order or order above $99</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 d-flex align-items-center gap-3 justify-content-center">
+                    <div class="service-icon-box">
+                        <i class="bi bi-telephone text-dark fs-3"></i>
+                    </div>
+                    <div class="service-info">
+                        <h6 class="mb-1 fw-bold text-uppercase" style="font-size: 0.78rem; letter-spacing: 0.5px;">
+                            Support 24/7</h6>
+                        <p class="mb-0 text-muted" style="font-size: 0.75rem;">Contact us 24 hours a day, 7 days a week
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="col-12 col-md-4 d-flex align-items-center gap-3 justify-content-md-end justify-content-center">
+                    <div class="service-icon-box">
+                        <i class="bi bi-arrow-left-right text-dark fs-3"></i>
+                    </div>
+                    <div class="service-info">
+                        <h6 class="mb-1 fw-bold text-uppercase" style="font-size: 0.78rem; letter-spacing: 0.5px;">30
+                            Days Return</h6>
+                        <p class="mb-0 text-muted" style="font-size: 0.75rem;">Simply return it within 30 days for an
+                            exchange.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="salehub-footer pt-5 pb-4 mt-5">
+        <div class="container position-relative">
+            <div class="row">
+
+                <div class="col-12 col-md-6 col-lg-3 mb-4 mb-lg-0 pe-lg-4">
+                    <h3 class="footer-logo fw-bold text-dark mb-4">Salehub</h3>
+                    <ul class="list-unstyled footer-contact-info text-muted">
+                        <li class="mb-3">Call Us : +123-456-789</li>
+                        <li class="mb-3">info@example.com</li>
+                        <li class="mb-4">Monday till Friday 10 to 6 EST</li>
+                    </ul>
+                    <div class="payment-methods d-flex gap-2 align-items-center">
+                        <span class="payment-icon border rounded px-2 py-1"><i
+                                class="bi bi-credit-card-fill text-primary"></i></span>
+                        <span class="payment-icon border rounded px-2 py-1"><i
+                                class="bi bi-credit-card-2-front-fill text-danger"></i></span>
+                        <span class="payment-icon border rounded px-2 py-1"><span class="fw-bold text-primary"
+                                style="font-size:10px">VISA</span></span>
+                        <span class="payment-icon border rounded px-2 py-1"><span class="fw-bold text-info"
+                                style="font-size:10px">PayPal</span></span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 mb-4 mb-lg-0">
+                    <h6 class="footer-heading fw-bold text-uppercase mb-4">Customer Support</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Customer Service</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Shipping and Delivery</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Returns</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Size Charts</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Email Signup</a></li>
+                        <li class="mb-0"><a href="#" class="text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 mb-4 mb-lg-0">
+                    <h6 class="footer-heading fw-bold text-uppercase mb-4">Our Shop</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-3"><a href="#" class="text-decoration-none">New Arrivals</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Top Trending</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Autumn Collection</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Back in Stock</a></li>
+                        <li class="mb-3"><a href="#" class="text-decoration-none">Bikini Tops</a></li>
+                        <li class="mb-0"><a href="#" class="text-decoration-none">Bikini Bottoms</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h6 class="footer-heading fw-bold text-uppercase mb-4">Newsletter</h6>
+                    <p class="footer-newsletter-desc text-muted mb-4">
+                        Get 15% off your first purchase! Plus, be the first to know about sales, new product launches
+                        and exclusive offers!
+                    </p>
+
+                    <form action="#" class="mb-4">
+                        <div class="input-group newsletter-form">
+                            <input type="email" class="form-control rounded-0 shadow-none border-end-0"
+                                placeholder="Email address" required>
+                            <button class="btn btn-dark rounded-0 px-4 fw-bold" type="submit">Join</button>
+                        </div>
+                    </form>
+
+                    <div class="social-icons d-flex gap-3">
+                        <a href="#" class="text-dark"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-pinterest"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-vimeo"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+         <a href="#"
+                class="scroll-top-btn border rounded-circle d-flex align-items-center justify-content-center text-dark text-decoration-none position-absolute">
+                <i class="bi bi-chevron-up"></i>
+            </a>
+    </footer>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</body>
+
+</html>
